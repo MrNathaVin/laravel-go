@@ -1,0 +1,11 @@
+.git
+.agents
+.aws
+.codex
+.env*
+app
+node_modules
+public/build
+public/hot
+bootstrap/ssr
+storage
